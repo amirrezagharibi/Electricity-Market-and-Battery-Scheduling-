@@ -1,0 +1,6 @@
+irish-electricity-data
+pandas
+numpy
+matplotlib
+pyarrow
+pytest
