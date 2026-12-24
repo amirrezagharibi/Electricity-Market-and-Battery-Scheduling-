@@ -34,7 +34,7 @@ It is a **portfolio project** for PhD-level applied/research scientist internshi
 
 ## Stack
 
-- Python 3.11+, pandas, SQLite (via `sqlite3`), pytest
+- Python 3.12+ (required by `irish-electricity-data`), pandas, SQLite (via `sqlite3`), pytest
 - `irish-electricity-data` (SEMO, SEMOpx and EirGrid data)
 - Later: Streamlit, LightGBM, Pyomo with the HiGHS solver (open source, so anyone can run it;
   Gurobi only as an optional extra)
