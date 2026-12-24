@@ -1,0 +1,4 @@
+[tool.pytest.ini_options]
+# The package lives in src/, so tests need that folder on the import path.
+pythonpath = ["src"]
+testpaths = ["tests"]
